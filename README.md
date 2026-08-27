@@ -7,7 +7,7 @@ Lo que más he trabajado últimamente:
 **[IRIS](https://github.com/javana24/Iris)** — plataforma para prevención de violencia de género con simulador de chat e IA. Mención honorífica en InnoSocial Málaga 2026.  
 Demo: https://www.irisapp.es/
 
-**TripMate** — colaboré en el front (Angular + Firebase) de una app de viajes.  
+**TripMate** — colaboré en el front (Angular + Firebase) y en el back (node.js) de una app de viajes.  
 Repo del equipo: https://github.com/albertoomaldonadoo/TRIPMATEAI-WEB-FB · Demo: https://tripmateai-web-fb.vercel.app
 
 Stack que más uso: Angular, TypeScript, Kotlin, Firebase, Node.
