@@ -11,11 +11,11 @@ Repo: [javana24/portfolio](https://github.com/javana24/portfolio)
 
 ### Proyectos
 
-**[IRIS](https://github.com/javana24/Iris)** — plataforma educativa para prevenir la violencia de género, con un simulador de chat con IA (Llama 3.1 con Ollama y respaldo en Gemini). Mención honorífica en InnoSocial Málaga 2026.  
+**[IRIS](https://github.com/javana24/Iris)** — plataforma educativa para prevenir la violencia de género, con un simulador de chat con IA (Groq y, de respaldo, Ollama en un servidor del instituto vía Cloudflare Tunnel). Mención honorífica en InnoSocial Málaga 2026.  
 Web: [Iris](https://github.com/javana24/Iris) · Backend: [iris-node](https://github.com/javana24/iris-node) · App Android: [IRISAPPMOVIL](https://github.com/javana24/IRISAPPMOVIL) · Demo: https://www.irisapp.es/
 
 **TripMate** — colaboré en el front (Angular + Firebase) y en el back (Node) de una app de viajes.  
-Repo del equipo: https://github.com/albertoomaldonadoo/TRIPMATEAI-WEB-FB · Demo: https://tripmateai-web-fb.vercel.app
+Repo del equipo: https://github.com/albertoomaldonadoo/TRIPMATEAI-WEB-FB
 
 ### Stack
 
