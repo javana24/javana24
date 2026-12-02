@@ -25,3 +25,4 @@ Angular · TypeScript · Node.js · PostgreSQL · Kotlin · Firebase · Python �
 
 - LinkedIn: [javier-ballesteros-dev](https://www.linkedin.com/in/javier-ballesteros-dev/)
 - Email: javibamar06@gmail.com
+- CV: [descargar en PDF](https://portfolio-one-zeta-lp42omy1fb.vercel.app/CV-Javier_Ballesteros.pdf)
